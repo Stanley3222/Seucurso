@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Curso de Marketing — Acesso</title>
+  <meta name="description" content="Curso completo de marketing.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Modal/menu que abre automaticamente -->
+  <div id="menuModal" class="modal">
+    <div class="modal-panel">
+      <button id="closeModal" class="modal-close" aria-label="Fechar">✕</button>
+        <!-- Imagem do post Instagram -->
+        <img src="post-instagram.png" 
+             alt="5 Estratégias para começar no digital" 
+             style="width:100%; border-radius:10px; margin-bottom:15px;">
+
+      <h2>Bem-vindo — Navegue pelo menu</h2>
+      <nav class="modal-nav">
+        <a href="#sobre">Sobre</a>
+        <a href="#conteudo">Conteúdo</a>
+        <a href="#preco">Comprar</a>
+        <a href="login.html">Área do Aluno</a>
+      </nav>
+    </div>
+  </div>
+
+  <header class="hero">
+    <div class="hero-inner">
+      <div>
+        <h1>Domine o Marketing Digital</h1>
+        <p>Curso completo:, vídeos, templates e certificado.</p>
+        <div class="cta-row">
+          <button id="buyNow" class="btn-primary">Comprar agora — R$29</button>
+          <a href="login.html" class="btn-ghost">Área do Aluno</a>
+        </div>
+      </div>
+      <img src="https://via.placeholder.com/520x300.png?text=Curso+Thumbnail" alt="Curso">
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="sobre" class="card">
+      <h2>Sobre o curso</h2>
+      <p>Teoria + prática + exercícios. Para empreendedores e profissionais.</p>
+    </section>
+
+    <section id="conteudo" class="card">
+      <h2>Conteúdo</h2>
+      <ol>
+        <li>Parte 1 — Fundamentos</li>
+        <li>Parte 2 — Marketing digital</li>
+        <li>Parte 3 — Funis e métricas</li>
+        <li>Parte 4 — Estratégias avançadas</li>
+      </ol>
+    </section>
+
+    <section id="preco" class="card">
+      <h2>Plano Completo</h2>
+      <p class="price">R$29</p>
+      <p>Pagamento via Nubank (link de cobrança)</p>
+      <button class="btn-primary buy" data-plan="pro">Pagar com Nubank</button>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2025 SeuCurso • suporte@seudominio.com</p>
+  </footer>
+
+  <script src="main.js" defer></script>
+</body>
+</html>

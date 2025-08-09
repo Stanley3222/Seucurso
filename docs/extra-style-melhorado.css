@@ -1,0 +1,47 @@
+
+/* Banner no topo com imagem de fundo */
+#banner-topo {
+    background: url('banner-bg.jpg') center/cover no-repeat;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 1.5em;
+    font-weight: bold;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+#banner-topo img.icon {
+    width: 40px;
+    height: 40px;
+}
+
+#banner-topo button {
+    background-color: #ff9800;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-size: 1em;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+#banner-topo button:hover {
+    transform: scale(1.05);
+}
+
+@media (max-width: 600px) {
+    #banner-topo {
+        font-size: 1.1em;
+        padding: 15px;
+    }
+    #banner-topo img.icon {
+        width: 30px;
+        height: 30px;
+    }
+}

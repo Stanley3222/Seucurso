@@ -1,0 +1,30 @@
+/* Estilo do banner */
+#banner-topo {
+    background: linear-gradient(135deg, #6a11cb, #2575fc);
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 1.5em;
+    font-weight: bold;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+}
+
+/* Melhorias visuais gerais */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+button, .btn-primary {
+    background-color: #ff9800 !important;
+    color: white !important;
+    border: none !important;
+    padding: 12px 24px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+button:hover, .btn-primary:hover {
+    transform: scale(1.05);
+}
